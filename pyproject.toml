@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "keycheck"
+version = "1.2.0"
+description = "API 密钥健康检查与轮换助手：探测检查、暴露风险报告、一键轮换"
+requires-python = ">=3.9"
+
+[tool.setuptools]
+py-modules = ["keycheck"]
